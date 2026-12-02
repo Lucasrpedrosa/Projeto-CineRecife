@@ -1,57 +1,68 @@
-# 🎬 CineRecife — Sistema de Gestão de Cinema
+# 🎬 CineRecife – Sistema de Gestão de Cinema
 
-Projeto final da disciplina Laboratório de Programação 2026.2 — Profª Rafaella Matos
+Projeto final da disciplina Laboratório de Programação  2026.2 — Profª Rafaella Matos
+
 
 ## Grupo X
 
-| Integrante | Matrícula | Usuário GitHub | Funções sob sua responsabilidade |
-|---|---|---|---|
-|  |  |  |  |
-
-- Líder: Lucas Ribeiro Pedrosa
-- Variante (pela matrícula do(a) líder): (ex.: 4-5 — R$ 28,00, quarta-feira, 30%, 45 assentos, Terror)
+|      Integrante      |   Matrícula   |  Usuário GitHub  |            Funções               |
+| -------------------- | ------------- | ---------------- | -------------------------------- |
+|  Jean Soares Santos  |    256551     |  JeanSoaressss   | Listar filmes e Cadastrar filmes |
 
 ## Sobre o sistema
-(Explique com suas palavras o que o sistema faz, em 3 a 5 linhas.)
 
-## Como executar
-1. Tenha o Python 3 instalado (ou use o Codespaces / Colab).
-2. Baixe o arquivo `cinerecife.py`.
-3. No terminal, rode: `python cinerecife.py`
+O CineRecife é um sistema de gerenciamento de cinema que permite cadastrar e listar filmes, organizar sessões, controlar vendas de ingressos e consultar informações da bilheteria.
+
+## Variante
+
+- Final da matrícula do líder: 1
+- Preço da inteira: R$ 30,00
+- Dia promocional: Segunda-feira
+- Desconto: 20%
+- Capacidade da sala: 40 assentos
+- Gênero do filme extra: 
 
 ## Funcionalidades
-- [ ] Listar filmes
-- [ ] Cadastrar filme
+
+- [x] Listar filmes
+- [x] Cadastrar filmes
 - [ ] Remover filme
-- [ ] Buscar por gênero
+- [ ] Buscar filmes por gênero
 - [ ] Vender ingresso
 - [ ] Cancelar venda
-- [ ] Relatório
-(Marque com [x] o que funciona. Se algo ficou incompleto, explique aqui.)
-
-## Estruturas de dados utilizadas
-(Explique por que usou lista, tupla, set e dictionary em cada parte do sistema.)
+- [ ] Relatório da bilheteria
 
 ## Como funciona cada parte
-Cada integrante escreve, com as próprias palavras, como funcionam as funções pelas quais foi responsável e uma decisão que tomou (por exemplo, por que usou um set ali). Mínimo de 1 parágrafo por integrante.
 
-### Nome do integrante — funções: exemplo_1(), exemplo_2()
-(texto)
+### Responsável: Seu nome
 
-## Exemplo de uso
-(Cole aqui um trecho da saída do terminal de uma venda completa.)
+**Funções: listar_filmes(filmes) e cadastrar_filme(filmes)**
 
-## Maior dificuldade e como resolvi
-(Escreva um parágrafo.)
+A função listar_filmes apresenta os filmes cadastrados em ordem alfabética pelo título, mostrando código, gênero, classificação indicativa, duração, horários das sessões e quantidade de assentos disponíveis.
+
+A função cadastrar_filme permite adicionar novos filmes ao sistema, verificando se o código já existe, confirmando as informações digitadas e cadastrando os horários das sessões com os respectivos conjuntos de assentos ocupados.
+
+## Como executar
+
+1. Tenha o Python 3 instalado.
+2. Baixe o arquivo cinerecife.py.
+3. Abra o terminal na pasta do projeto.
+4. Execute: `python cinerecife.py`
+
+## Estruturas de dados utilizadas
+
+- Listas
+- Tuplas
+- Conjuntos
+- Dicionários
+
+## Maior dificuldade e como resolvi(Escreva um parágrafo.)
+
+Minha maior dificuldade foi como eu poderia mostrar os assentos ocupados. Assim, criei um dicionário de conjunto vazio chamado "ocupados", para poder facilitar o acesso dos assentos ocupados em cada horário.
 
 ## Declaração de uso de Inteligência Artificial
+
 Marque UMA opção:
-
-- [ ] Declaro que NÃO utilizei nenhuma ferramenta de IA neste projeto.
-- [ ] Declaro que utilizei IA apenas para os fins permitidos, conforme abaixo:
-
-| Integrante | Ferramenta | Data | Pergunta feita (copie exatamente) | O que fez com a resposta |
-|------------|------------|------|-----------------------------------|--------------------------|
-|            |            |      |                                   |                          |
-
-Declaramos que todo o código deste repositório foi escrito pelos integrantes do grupo.
+- [x] Declaro que NÃO utilizei nenhuma ferramenta de IA neste projeto.
+- [ ] Declaro que utilizei IA apenas para os fins permitidos, conforme
+abaixo:
