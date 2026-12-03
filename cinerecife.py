@@ -1,0 +1,20 @@
+PRECO_INTEIRA = 30.00          
+CAPACIDADE = 40                
+CLASSIFICACOES_VALIDAS = (0, 10, 12, 14, 16, 18)   
+
+filmes = [
+    {"codigo": 101, "titulo": "Maré Alta no Capibaribe", "genero": "Drama",
+     "classificacao": 12, "duracao": 110, "sessoes": ("14:00", "19:00"),
+     "ocupados": {"14:00": set(), "19:00": set()}},
+    {"codigo": 102, "titulo": "Robôs do Sertão", "genero": "Ficção científica",
+     "classificacao": 10, "duracao": 95, "sessoes": ("15:30", "18:00", "20:30"),
+     "ocupados": {"15:30": set(), "18:00": set(), "20:30": set()}},
+    {"codigo": 103, "titulo": "O Segredo do Casarão", "genero": "Terror",
+     "classificacao": 16, "duracao": 102, "sessoes": ("21:00",),
+     "ocupados": {"21:00": set()}},
+    {"codigo": 104, "titulo": "Frevo no Pé", "genero": "Comédia",
+     "classificacao": 0, "duracao": 88, "sessoes": ("13:00", "16:00"),
+     "ocupados": {"13:00": set(), "16:00": set()}},
+]
+
+vendas = []  
