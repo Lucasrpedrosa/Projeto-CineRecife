@@ -6,7 +6,7 @@ Projeto final da disciplina Laboratório de Programação 2026.2 — Profª Rafa
 
 | Integrante | Matrícula | Usuário GitHub | Funções sob sua responsabilidade |
 |---|---|---|---|
-| Pedro cabral | 256511 | predocabral7-cloud | venda e cancelamento de ingresso |
+| Pedro Cabral | 256511 | predocabral7-cloud | venda e cancelamento de ingresso |
 
 - Líder: Lucas Ribeiro Pedrosa
 - Variante (pela matrícula do(a) líder): (ex.: 4-5 — R$ 28,00, quarta-feira, 30%, 45 assentos, Terror)
