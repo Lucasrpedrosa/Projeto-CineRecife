@@ -18,3 +18,12 @@ filmes = [
 ]
 
 vendas = []  
+
+produtos = {
+    "pipoca": {"nome": "Pipoca média", "preco": 18.00, "estoque": 30},
+    "refri": {"nome": "Refrigerante 500 ml", "preco": 9.00, "estoque": 40},
+    "agua": {"nome": "Água 500 ml", "preco": 5.00, "estoque": 25},
+    "chocolate": {"nome": "Chocolate", "preco": 7.50, "estoque": 20},
+}
+
+vendas_bomboniere = []   
