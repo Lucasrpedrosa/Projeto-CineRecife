@@ -1,0 +1,105 @@
+# 🎬 CineRecife — Sistema de Gestão de Cinema
+
+Projeto final da disciplina Laboratório de Programação 2026.2 — Profª Rafaella Matos
+
+## Grupo X
+
+| Integrante | Matrícula | Usuário GitHub | Funções sob sua responsabilidade |
+|---|---|---|---|
+| João Arthur | 256431 | joaoarthurts08 | filmes_por_genero e remover_filme |
+
+- Líder: Lucas Ribeiro Pedrosa
+- Variante (pela matrícula do(a) líder): 0-1 — R$ 30,00, segunda, 20%, 40 assentos, Animação
+
+## Sobre o sistema
+(Explique com suas palavras o que o sistema faz, em 3 a 5 linhas.)
+ é um sistema simples de gerenciamento de um cinema, onde é possível alterar a lista de filmes em exibição, podendo cadastrar ou remove-los, e também procurar quais os filmes em exibição pelo genero dos filmes. também é possível gerenciar a parte de vendas de ingressos dos filmes, registrando as vendas, ou cancelando quando necessario, guardando as informações das sessões no registro da venda dos ingressos. e gerando um relatório das vendas do cinema quando pedido.
+## Como executar
+1. Tenha o Python 3 instalado (ou use o Codespaces / Colab).
+2. Baixe o arquivo `cinerecife.py`.
+3. No terminal, rode: `python cinerecife.py`
+
+## Funcionalidades
+- [ ] Listar filmes
+- [ ] Cadastrar filme
+- [x] Remover filme
+- [x] Buscar por gênero
+- [ ] Vender ingresso
+- [ ] Cancelar venda
+- [ ] Relatório
+(Marque com [x] o que funciona. Se algo ficou incompleto, explique aqui.)
+
+## Estruturas de dados utilizadas
+(Explique por que usou lista, tupla, set e dictionary em cada parte do sistema.)
+#Listas: Armazenam o histórico de vendas com .append() na compra e .remove() no cancelamento.Utilizadas também na list comprehension para listar os assentos disponíveis e calcular o maior id
+#Tuplas: Guardam os horários fixos e imutáveis das sessões em filme["sessoes"]e realizam a validação rápida de opções como ("S", "N").
+#Sets: Mantêm os assentos vendidos por sessão, evitando assentos duplicados (`.add()` ao vender e `.discard()` ao cancelar)[1].
+#Dicionários: Estruturam os dados do filme (com o dicionário aninhado de sessões e assentos) e organizam os registros individuais de cada venda com as 7 chaves exigidas
+
+## Como funciona cada parte
+Cada integrante escreve, com as próprias palavras, como funcionam as funções pelas quais foi responsável e uma decisão que tomou (por exemplo, por que usou um set ali). Mínimo de 1 parágrafo por integrante.
+a função filmes_por_genero() permite que o usuário busque filmes de acordo com o gênero desejado. O sistema compara o gênero digitado com os gêneros cadastrados e apresenta os filmes encontrados, mostrando informações como título, classificação e duração. E a remover_filme() permite que o usuário remova um filme do sistema pelo seu código. Primeiro, apresenta os filmes disponíveis com seus respectivos códigos e títulos. Depois, verifica se o código digitado existe e, caso encontre, remove o filme da lista.
+
+### Nome do integrante — funções: exemplo_1(), exemplo_2()
+#João Arthur - funções: remover_filme(), filmes_por_genero()
+
+## Exemplo de uso
+(Cole aqui um trecho da saída do terminal de uma remoção de filme.)
+
+========================================
+[REMOVER FILME]
+========================================
+FILMES DISPONÍVEIS:
+
+Código: 101
+Título: Maré Alta no Capibaribe
+
+Código: 102
+Título: Robôs do Sertão
+
+Código: 103
+Título: O Segredo do Casarão
+
+Código: 104
+Título: Frevo no Pé
+
+Digite o código do filme que deseja remover: 104
+
+Filme removido com sucesso!
+
+Deseja remover outro filme? (s/n): s
+========================================
+[REMOVER FILME]
+========================================
+FILMES DISPONÍVEIS:
+
+Código: 101
+Título: Maré Alta no Capibaribe
+
+Código: 102
+Título: Robôs do Sertão
+
+Código: 103
+Título: O Segredo do Casarão
+
+Digite o código do filme que deseja remover: 101
+
+Filme removido com sucesso!
+
+Deseja remover outro filme? (s/n): n
+Operação encerrada!
+
+## Maior dificuldade e como resolvi
+fazer a conversão das entradas possíveis sem dar erro e sem usar o try/except, mas consegui adaptar usando métodos
+
+## Declaração de uso de Inteligência Artificial
+Marque UMA opção:
+
+- [x] Declaro que NÃO utilizei nenhuma ferramenta de IA neste projeto.
+- [ ] Declaro que utilizei IA apenas para os fins permitidos, conforme abaixo:
+
+| Integrante | Ferramenta | Data | Pergunta feita (copie exatamente) | O que fez com a resposta |
+|------------|------------|------|-----------------------------------|--------------------------|
+|            |            |      |                                   |                          |
+
+Declaramos que todo o código deste repositório foi escrito pelos integrantes do grupo.
