@@ -6,7 +6,11 @@ Projeto final da disciplina Laboratório de Programação 2026.2 — Profª Rafa
 
 | Integrante | Matrícula | Usuário GitHub | Funções sob sua responsabilidade |
 |---|---|---|---|
-|  |  |  |  |
+| Lucas Ribeiro |  |  |  |
+| Pedro Cabral |  |  |  |
+| Jean Soares |  |  |  |
+| Mauro Rogério |  |  |  |
+| João Arthur |  |  |  |
 
 - Líder: Lucas Ribeiro Pedrosa
 - Variante (pela matrícula do(a) líder): (ex.: 4-5 — R$ 28,00, quarta-feira, 30%, 45 assentos, Terror)
@@ -47,7 +51,7 @@ Cada integrante escreve, com as próprias palavras, como funcionam as funções 
 ## Declaração de uso de Inteligência Artificial
 Marque UMA opção:
 
-- [ ] Declaro que NÃO utilizei nenhuma ferramenta de IA neste projeto.
+- [X] Declaro que NÃO utilizei nenhuma ferramenta de IA neste projeto.
 - [ ] Declaro que utilizei IA apenas para os fins permitidos, conforme abaixo:
 
 | Integrante | Ferramenta | Data | Pergunta feita (copie exatamente) | O que fez com a resposta |
