@@ -8,9 +8,29 @@ def ler_inteiro(mensagem, minimo, maximo):
                 return valor
         print(f"  Digite um número inteiro entre {minimo} e {maximo}.")
 
+def buscar_filme(filmes, codigo):
+    for filme in filmes:
+        if filme["codigo"] == codigo:
+            return filme
 
+def calcular_preco(preco_base, tipo="inteira", promocional=False):
+    valor = float(preco_base)
 
-def vender_ingresso(filmes, vendas, promocional, capacidade, assentos_preferenciais):
+    if tipo.lower() == "meia":
+        valor = valor * 0.5
+
+    if promocional == True:
+        valor = valor * 0.80
+
+    return valor
+
+def validar_idade(idade, classificacao):
+    if idade >= classificacao:
+        return True
+    else:
+        return False
+
+def vender_ingresso(filmes, vendas, promocional, capacidade, preco_inteira):
     
     
     codigo_filme = ler_inteiro("Digite o código do filme: ", 1, 999999)
@@ -36,7 +56,7 @@ def vender_ingresso(filmes, vendas, promocional, capacidade, assentos_preferenci
 
 # se todos os assentos já estão ocupados, não dá para vender
 
-    if len(assentos_ocupados) >= CAPACIDADE:
+    if len(assentos_ocupados) >= capacidade:
         print("Essa sessão está lotada.")
         return
 
@@ -50,34 +70,19 @@ def vender_ingresso(filmes, vendas, promocional, capacidade, assentos_preferenci
         )
         return
 
-# pergunta se o cliente é preferencial (repete até digitar S ou N)
-
-    while True:
-        preferencial = input(
-            "Cliente preferencial (idoso, gestante ou PcD)? (S/N): "
-        ).strip().upper()
-        if preferencial in ("S", "N"):
-            break
-        print("Digite S ou N.")
-
-# monta a lista de assentos livres para esse tipo de cliente:
-# cliente comum não pode usar os assentos reservados
-
     assentos_livres = [
         numero
         for numero in range(1, capacidade + 1)
         if numero not in assentos_ocupados
-        and (preferencial == "S" or numero > assentos_preferenciais)
+        
     ]
-
-# se não sobrou nenhum, sai da função (evita o loop infinito)
     if len(assentos_livres) == 0:
         print("Não há assentos disponíveis para este tipo de cliente.")
         return
 
     print(f"Assentos livres: {assentos_livres}")
 
-# escolha do assento (repete até digitar um assento válido)
+
 
     while True:
         assento = ler_inteiro(
@@ -86,12 +91,9 @@ def vender_ingresso(filmes, vendas, promocional, capacidade, assentos_preferenci
 
         if assento in assentos_ocupados:
             print("Esse assento já está ocupado.")
-        elif assento <= assentos_preferenciais and preferencial == "N":
-            print("Esse assento é reservado para clientes preferenciais.")
         else:
             break
 
-# pergunta o tipo do ingresso (repete até digitar I ou M)
 
     while True:
         tipo_codigo = input(

@@ -5,8 +5,11 @@ def menu_principal():
     
 def promocional():
     menu_principal()
-    promocional = str(input('Informe o dia da semana>>> '))
-    return promocional
+    promocional = str(input('Informe o dia da semana (exemplo: quarta-feira)>>> ')).upper()
+    if promocional == 'SEGUNDA-FEIRA':
+        return True
+    else:
+        return False
 def menu_opcao():
     print(f'{'='*5} CineRecife {'='*5}\n1 - Listar filmes em cartaz\n2 - Cadastrar filme\n3 - Remover filme\n4 - Bucar filmes por gênero\n5 - Vender ingresso\n6 - Cancelar venda\n7 - Relatório da bilheteria\n8 - Bomboniere\n0 - Sair\n\n')
     opcao = int(input("Escolha uma das opções>>> "))

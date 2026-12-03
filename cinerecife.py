@@ -47,7 +47,7 @@ def main():
         elif op == 4:
             filmes_por_genero(filmes)
         elif op == 5:
-            vender_ingresso(filmes, vendas, promocao)
+            vender_ingresso(filmes, vendas, promocao, CAPACIDADE, PRECO_INTEIRA)
         elif op == 6:
             cancelar_venda(filmes, vendas)
         elif op == 7:

@@ -28,16 +28,14 @@ Projeto final da disciplina Laboratório de Programação 2026.2 — Profª Rafa
 - [X] Cadastrar filme
 - [X] Remover filme
 - [X] Buscar por gênero
-- [ ] Vender ingresso
-- [ ] Cancelar venda
+- [X] Vender ingresso
+- [X] Cancelar venda
 - [X] Relatório
 (Marque com [x] o que funciona. Se algo ficou incompleto, explique aqui.)
 
-#Funções: vender_ingressos() e cancelar_venda
-#Funções não foram implementadas corretamente, faltante funções auxiliares como: buscar_filmes() e calcular()
 
 ## Estruturas de dados utilizadas
-(Explique por que usou lista, tupla, set e dictionary em cada parte do sistema.)
+
 
 #Listas: Armazenam o histórico de vendas com .append() na compra e .remove() no cancelamento. Utilizadas também na list comprehension para listar os assentos disponíveis e calcular o maior id
 
@@ -66,16 +64,93 @@ A função listar_filmes apresenta os filmes cadastrados em ordem alfabética pe
 A função cadastrar_filme permite adicionar novos filmes ao sistema, verificando se o código já existe, confirmando as informações digitadas e cadastrando os horários das sessões com os respectivos conjuntos de assentos ocupados.
 
 ### Nome do integrante — funções: exemplo_1(), exemplo_2()
-#Pedro Cabral compra e cancelamento de ingressos
+#Pedro Cabral - funções: vender_ingressos, cancelar_venda()
 #João Arthur - funções: remover_filme(), filmes_por_genero()
 #Lucas Ribeiro - funções: vender_bomboniere()
-#Mauro Rigério - funções: 
+#Mauro Rogério - funções: gerar_relatorio(), sair()
+#Jean Soares - funções: listar_filmes(), cadastrar_filme()
 
 ## Exemplo de uso
-(Cole aqui um trecho da saída do terminal de uma venda completa.)
+==================== SEJA BEM VINDO(A) AO PROGRAMA CINERECIFE ====================
+
+Grupo 5 · Variante 0-1
+
+Integrantes:
+Lucas Ribeiro Pedrosa - 162581
+Mauro Rogério - 257288
+Pedro Cabral - 256511
+Jean Soares - 256551
+João Arthur - 256431
+
+
+Informe o dia da semana (exemplo: quarta-feira)>>> segunda-feira
+===== CineRecife =====
+1 - Listar filmes em cartaz
+2 - Cadastrar filme
+3 - Remover filme
+4 - Bucar filmes por gênero
+5 - Vender ingresso
+6 - Cancelar venda
+7 - Relatório da bilheteria
+8 - Bomboniere
+0 - Sair
+
+
+Escolha uma das opções>>> 1
+
+FILMES EM CARTAZ:
+
+Código: 104
+Título: Frevo no Pé
+Gênero: Comédia
+Classificação: Livre
+Duração: 01:28
+Sessões:
+  Horário: 13:00 | Assentos livres: 40
+  Horário: 16:00 | Assentos livres: 40
+
+Código: 101
+Título: Maré Alta no Capibaribe
+Gênero: Drama
+Classificação: 12 anos
+Duração: 01:50
+Sessões:
+  Horário: 14:00 | Assentos livres: 40
+  Horário: 19:00 | Assentos livres: 40
+
+Código: 103
+Título: O Segredo do Casarão
+Gênero: Terror
+Classificação: 16 anos
+Duração: 01:42
+Sessões:
+  Horário: 21:00 | Assentos livres: 40
+
+Código: 102
+Título: Robôs do Sertão
+Gênero: Ficção científica
+Classificação: 10 anos
+Duração: 01:35
+Sessões:
+  Horário: 15:30 | Assentos livres: 40
+  Horário: 18:00 | Assentos livres: 40
+  Horário: 20:30 | Assentos livres: 40
+===== CineRecife =====
+1 - Listar filmes em cartaz
+2 - Cadastrar filme
+3 - Remover filme
+4 - Bucar filmes por gênero
+5 - Vender ingresso
+6 - Cancelar venda
+7 - Relatório da bilheteria
+8 - Bomboniere
+0 - Sair
+
+
+Escolha uma das opções>>>   
 
 ## Maior dificuldade e como resolvi
-a parte de calcular o id e resolvi usando max() ao inves de len() +1 pra manter a ordem mesmo se cancelar alguma venda
+A parte de calcular o id e resolvi usando max() ao inves de len() +1 pra manter a ordem mesmo se cancelar alguma venda
 ## Declaração de uso de Inteligência Artificial
 Marque UMA opção:
 
