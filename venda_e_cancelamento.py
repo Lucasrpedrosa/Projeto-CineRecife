@@ -1,6 +1,16 @@
+def ler_inteiro(mensagem, minimo, maximo):
+    
+    while True:
+        entrada = input(mensagem)
+        if entrada.isdigit():
+            valor = int(entrada)
+            if minimo <= valor <= maximo:
+                return valor
+        print(f"  Digite um número inteiro entre {minimo} e {maximo}.")
 
 
-def vender_ingresso(filmes, vendas, promocional):
+
+def vender_ingresso(filmes, vendas, promocional, capacidade, assentos_preferenciais):
     
     
     codigo_filme = ler_inteiro("Digite o código do filme: ", 1, 999999)
@@ -55,9 +65,9 @@ def vender_ingresso(filmes, vendas, promocional):
 
     assentos_livres = [
         numero
-        for numero in range(1, CAPACIDADE + 1)
+        for numero in range(1, capacidade + 1)
         if numero not in assentos_ocupados
-        and (preferencial == "S" or numero > ASSENTOS_PREFERENCIAIS)
+        and (preferencial == "S" or numero > assentos_preferenciais)
     ]
 
 # se não sobrou nenhum, sai da função (evita o loop infinito)
@@ -71,12 +81,12 @@ def vender_ingresso(filmes, vendas, promocional):
 
     while True:
         assento = ler_inteiro(
-            f"Escolha um assento de 1 a {CAPACIDADE}: ", 1, CAPACIDADE
+            f"Escolha um assento de 1 a {capacidade}: ", 1, capacidade
         )
 
         if assento in assentos_ocupados:
             print("Esse assento já está ocupado.")
-        elif assento <= ASSENTOS_PREFERENCIAIS and preferencial == "N":
+        elif assento <= assentos_preferenciais and preferencial == "N":
             print("Esse assento é reservado para clientes preferenciais.")
         else:
             break
@@ -99,10 +109,9 @@ def vender_ingresso(filmes, vendas, promocional):
 # calcula o valor do ingresso
 
     valor = calcular_preco(
-        preco_base=PRECO_INTEIRA,
+        preco_base=preco_inteira,
         tipo=tipo.lower(),
-        promocional=promocional,
-    )
+        promocional = promocional    )
 
 # gera o id da venda: 1 se for a primeira, senão o maior id + 1
 

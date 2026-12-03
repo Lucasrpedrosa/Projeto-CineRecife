@@ -1,4 +1,4 @@
-def gerar_relatorio(filmes, vendas):
+def gerar_relatorio(filmes, vendas, capacidade):
     print("Relatório da bilheteria")
     print("=" * 30)
 
@@ -32,8 +32,8 @@ def gerar_relatorio(filmes, vendas):
     for filme in filmes:
         for sessao in filme["sessoes"]:
             ocupados = len(filme["ocupados"][sessao])
-            taxa = ocupados / CAPACIDADE * 100 if CAPACIDADE else 0
-            print(f"- {filme['titulo']} - {sessao}: {taxa:.1f}% ({ocupados}/{CAPACIDADE})")
+            taxa = ocupados / capacidade * 100 if capacidade else 0
+            print(f"- {filme['titulo']} - {sessao}: {taxa:.1f}% ({ocupados}/{capacidade})")
 
     print("\nGêneros em cartaz:")
     for genero in sorted(generos):
@@ -43,7 +43,7 @@ def gerar_relatorio(filmes, vendas):
     for venda, novo_total in zip(vendas, map(lambda venda: venda["total"] * 1.10, vendas)):
         print(f"- {venda['filme']}: R${novo_total:.2f}")
 
-def sair():
+def sair(vendas):
     print("\nResumo da bilheteria")
     print(f"Total de ingressos: {sum(venda['quantidade'] for venda in vendas)}")
     print(f"Total arrecadado: R${sum(venda['total'] for venda in vendas):.2f}")

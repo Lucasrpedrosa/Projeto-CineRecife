@@ -1,7 +1,8 @@
-import relatorio_e_saida_MauroAguiar
-import listar_filmes_e_cadastrar_filmes
-import venda_e_cancelamento
-import bomboniere_menu
+from relatorio_e_saida_MauroAguiar import gerar_relatorio, sair
+from listar_filmes_e_cadastrar_filmes import cadastrar_filme, listar_filmes
+from venda_e_cancelamento import cancelar_venda, vender_ingresso
+from bomboniere_menu import ler_inteiro, vender_bomboniere, menu_opcao, menu_principal, promocional
+from funcoes_filmes_genero_e_remover_filmes import remover_filme, filmes_por_genero
 
 PRECO_INTEIRA = 30.00          
 CAPACIDADE = 40                
@@ -31,4 +32,34 @@ produtos = {
     "chocolate": {"nome": "Chocolate", "preco": 7.50, "estoque": 20},
 }
 
-vendas_bomboniere = []   
+vendas_bomboniere = []  
+
+def main():
+    promocao = promocional()
+    while True:
+        op = menu_opcao()
+        if op == 1:
+            listar_filmes(filmes, CAPACIDADE)
+        elif op == 2:
+            cadastrar_filme(filmes, CLASSIFICACOES_VALIDAS)
+        elif op == 3:
+            remover_filme(filmes)
+        elif op == 4:
+            filmes_por_genero(filmes)
+        elif op == 5:
+            vender_ingresso(filmes, vendas, promocao)
+        elif op == 6:
+            cancelar_venda(filmes, vendas)
+        elif op == 7:
+            gerar_relatorio(filmes, vendas, CAPACIDADE)
+        elif op == 8:
+            vender_bomboniere(produtos, vendas_bomboniere)
+        elif op == 0:
+            sair(vendas)
+            break
+        else:
+            print("Erro ao executar!!")
+            break
+
+
+main()

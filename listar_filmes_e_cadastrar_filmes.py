@@ -3,7 +3,7 @@
 
 # Função 1 - Listar filmes em cartaz
 
-def listar_filmes(filmes):
+def listar_filmes(filmes, capacidade):
     if len(filmes) == 0:
         print("\nNão existem filmes cadastrados.")
     else:
@@ -34,7 +34,7 @@ def listar_filmes(filmes):
             for horario in filme["sessoes"]:
                 # calcula os assentos disponíveis
                 assentos_vendidos = len(filme["ocupados"][horario])
-                assentos_livres = CAPACIDADE - assentos_vendidos
+                assentos_livres = capacidade - assentos_vendidos
 
                 print("  Horário:", horario,
                       "| Assentos livres:", assentos_livres)
@@ -42,7 +42,7 @@ def listar_filmes(filmes):
 
 # Função 2 - Cadastrar filme
 
-def cadastrar_filme(filmes):
+def cadastrar_filme(filmes, classificacoes_validas):
     print("\nCADASTRAR FILME:")
 
     # solicita um código inteiro que ainda não exista
@@ -90,7 +90,7 @@ def cadastrar_filme(filmes):
         if texto.isdigit():
             classificacao = int(texto)
 
-            if classificacao in CLASSIFICACOES_VALIDAS:
+            if classificacao in classificacoes_validas:
                 break
             else:
                 print("Classificação inválida.")

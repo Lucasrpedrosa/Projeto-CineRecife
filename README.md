@@ -28,10 +28,13 @@ Projeto final da disciplina Laboratório de Programação 2026.2 — Profª Rafa
 - [X] Cadastrar filme
 - [X] Remover filme
 - [X] Buscar por gênero
-- [X] Vender ingresso
-- [X] Cancelar venda
+- [ ] Vender ingresso
+- [ ] Cancelar venda
 - [X] Relatório
 (Marque com [x] o que funciona. Se algo ficou incompleto, explique aqui.)
+
+#Funções: vender_ingressos() e cancelar_venda
+#Funções não foram implementadas corretamente, faltante funções auxiliares como: buscar_filmes() e calcular()
 
 ## Estruturas de dados utilizadas
 (Explique por que usou lista, tupla, set e dictionary em cada parte do sistema.)
