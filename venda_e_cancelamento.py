@@ -1,7 +1,7 @@
-# Venda de ingressos
+
 
 def vender_ingresso(filmes, vendas, promocional):
-    # pede o código e procura o filme no catálogo
+    
     
     codigo_filme = ler_inteiro("Digite o código do filme: ", 1, 999999)
     filme = buscar_filme(filmes, codigo_filme)

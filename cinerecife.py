@@ -1,3 +1,8 @@
+import relatorio_e_saida_MauroAguiar
+import listar_filmes_e_cadastrar_filmes
+import venda_e_cancelamento
+import bomboniere_menu
+
 PRECO_INTEIRA = 30.00          
 CAPACIDADE = 40                
 CLASSIFICACOES_VALIDAS = (0, 10, 12, 14, 16, 18)   
