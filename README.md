@@ -24,13 +24,13 @@ Projeto final da disciplina Laboratório de Programação 2026.2 — Profª Rafa
 3. No terminal, rode: `python cinerecife.py`
 
 ## Funcionalidades
-- [ ] Listar filmes
-- [ ] Cadastrar filme
-- [ ] Remover filme
-- [ ] Buscar por gênero
-- [ ] Vender ingresso
-- [ ] Cancelar venda
-- [ ] Relatório
+- [X] Listar filmes
+- [X] Cadastrar filme
+- [X] Remover filme
+- [X] Buscar por gênero
+- [X] Vender ingresso
+- [X] Cancelar venda
+- [X] Relatório
 (Marque com [x] o que funciona. Se algo ficou incompleto, explique aqui.)
 
 ## Estruturas de dados utilizadas
