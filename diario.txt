@@ -1,0 +1,5 @@
+diário 02/11:
+Junto ao meu grupo iniciamos a elaboração do projeto do CineRecife onde fiquei responsável pela parte de venda e cancelamento dos ingressos. Minha maior dificuldade foi usar max() +1 ao invés de usar o len(vendas) +1 na parte de id. Ao finalizar todo o código, subimos no repositório do GitHub com o arquivo de texto e código. 
+
+diário 03/11: 
+Organizei o próprio diário e o readme que havia enviado ao GitHub mas estava incompleto. Com isso finalizei as entregas para o projeto. 
